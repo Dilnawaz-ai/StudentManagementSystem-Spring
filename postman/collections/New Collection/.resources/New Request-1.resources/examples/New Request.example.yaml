@@ -1,0 +1,22 @@
+$kind: http-example
+request:
+  url: http://localhost:8080/students/102
+  method: PUT
+response:
+  statusCode: 400
+  statusText: ""
+  headers:
+    content-type: application/json
+    transfer-encoding: chunked
+    date: Thu, 13 Aug 2026 11:57:59 GMT
+    connection: close
+  body:
+    type: json
+    content: |-
+      {
+        "timestamp": "2026-08-13T11:57:59.390Z",
+        "status": 400,
+        "error": "Bad Request",
+        "path": "/students/102"
+      }
+order: 1786622284220
