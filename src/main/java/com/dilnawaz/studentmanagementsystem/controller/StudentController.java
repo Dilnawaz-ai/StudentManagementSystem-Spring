@@ -5,6 +5,7 @@ import com.dilnawaz.studentmanagementsystem.dto.StudentResponse;
 import com.dilnawaz.studentmanagementsystem.entity.Student;
 import com.dilnawaz.studentmanagementsystem.service.StudentService;
 import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.CrossOrigin;
 
 import jakarta.validation.Valid;
 import org.springframework.data.domain.Page;
@@ -15,10 +16,10 @@ import com.dilnawaz.studentmanagementsystem.dto.ApiResponse;
 
 import java.util.List;
 
+@CrossOrigin(origins = "*")
 @RestController
 @RequestMapping("/students")
 public class StudentController {
-
     private final StudentService studentService;
 
     public StudentController(StudentService studentService) {
